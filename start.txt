@@ -1,1 +1,2 @@
 Hello, welcome to my Git practical project
+Please enter your name to continue
